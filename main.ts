@@ -6,7 +6,7 @@
 
 import { createInterface } from 'node:readline';
 
-const CHURN_EVERY_BARS = 15;
+const CHURN_EVERY_BARS = 16;
 const CHURN_QUOTE_UNITS = 110_000_000n; // 110 USDC at 6 decimals
 const MIN_POSITION_FOR_CHURN = 200_000_000n;
 const STOP_BPS = 120n;
